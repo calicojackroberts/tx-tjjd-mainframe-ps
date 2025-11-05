@@ -1,0 +1,1064 @@
+[
+    {
+        "id": {
+            "rec_type": " 8\n",
+            "tycnbr": " 1234567\n",
+            "update": {
+                "userid": " USERID1\n",
+                "cent": " 20\n",
+                "date": " 150101\n",
+                "mode": " C\n"
+            },
+            "update_time": " 1230\n"
+        },
+        "ca_sig_in_home": {
+            "male": {
+                "name": " MICKEY MOUSE\n",
+                "relation": " 4\n"
+            },
+            "female": {
+                "name": " MINNIE MOUSE\n",
+                "relation": " 4\n"
+            }
+        },
+        "ca": {
+            "danger": {
+                "self": " Y\n",
+                "othrs": " Y\n"
+            },
+            "nbr": {
+                "runaway_home": " 1\n",
+                "runaway": {
+                    "plcmnt": " 0\n"
+                },
+                "in_home_siblings": " 03\n"
+            },
+            "hist_fires": " N\n",
+            "spc_needs_prep_adult": " Y\n",
+            "abuse": {
+                "abandon": " R\n",
+                "emotional": " R\n",
+                "supervision": " R\n"
+            },
+            "family": {
+                "poverty": " 0\n",
+                "chaotic": " 1\n",
+                "rigid": " 0\n",
+                "smothering": " 0\n",
+                "enmeshed": " 0\n",
+                "lack_disp": " 2\n",
+                "emotions": " 0\n",
+                "move": {
+                    "school": " 0\n",
+                    "parent": " 0\n"
+                },
+                "complaints": " 0\n",
+                "isolation": " 0\n",
+                "illiteracy": " 0\n"
+            },
+            "txt": {
+                "physical_helath": " LOW MEDICAL NEED.\n",
+                "mental_helath": " UCT DISORDER, ALCOHOL USE\n",
+                "sig": {
+                    "problems": " SUBSTANCE ABUSE AND FAMILY DRUG COUNSELING. ANGER ISSUES.\n",
+                    "info": " ME IN PRISON FOR DRUGS AND OTHER CRIMES.\n"
+                },
+                "out_home_dsch_reason": " UNSUCCESSFUL DISCHARGE; VIOLATION OF PROBATION\n",
+                "suicide": " FEELS REJECTED BY MOTHER AND FATHER.\n",
+                "assault_behav": " OR TO TJJD WAS EXTREMLY AGGRESSIVE.\n",
+                "criminal": " ASSAULTED THAT PERSON. BEFORE HE THREATENED TO STAB A YOUTH.\n",
+                "delinquency": " DEPRESSED OR REJECTED SELF DESTRUCTS\n",
+                "probation": " UNAUTHORIZED ROBBERY\n",
+                "failure": " VIOLATION OF FELONY PROBATION\n",
+                "impressions": " BULLY. SINCE O&A HAS NOT GOT INTO ANY TROUBLE. HAS BEEN RESPECTFUL\n",
+                "strengths": " RESPECTFUL WHENWANTS TO BE OR HAS TO BE.\n",
+                "behavior": " CIL AND HAS ASSAULTED A JUVENILE WHILE AT REC AT PRIOR PLACEMENT.\n",
+                "dev_history": " HAS TROUBLE CONCENTRATING IN SCHOOL.\n",
+                "referral": " WELL TO DISCIPLINE AND DOES WHAT WANTS TO DO.\n",
+                "goals": " TO ADRESS SUBSTANCE ABUSE, ANGER MANAGMENT AND FAMILY COUNSELING.\n",
+                "relationship": " AY OUT OF TROUBLE.\n",
+                "runaway": " HE RAN AWAY ONCE IN JUNE 2017.\n",
+                "problems": " NA\n",
+                "childs_relationships": " HAVE A RELATIONSHIP WITH ANY FAMILY OTHEER THAN GRANDPARENTS AND UNCL\n",
+                "overall_family": " ABLE TO DISCPLINE POSITIVELY. MEMBERS OF FAMILY HAVE SPENT TI\n",
+                "edu_problems": " NA\n",
+                "sub_abuse": {
+                    "youth": " EN DAYS A WEEK.\n",
+                    "family": " PARENTS HAVE SPENT TIME IN PRISON AS WELL.\n",
+                    "treatment": " UL AND FAMILY WAS NOT INVOLVED.\n"
+                },
+                "perpetrator": " .\n",
+                "happened": " HAS BEEN\n",
+                "cur_off": " FAIL TO OBEY PLACEMENT RULES\n"
+            },
+            "indiv": {
+                "violent": " N\n",
+                "suicide": " N\n",
+                "sub_abuse": " Y\n",
+                "criminal": " Y\n",
+                "criminal_child": " N\n",
+                "mental_retardation": " N\n",
+                "mental_ill": " N\n",
+                "physical_ill": " N\n",
+                "sexual": " N\n"
+            },
+            "ph": {
+                "date": " 160101\n",
+                "name": " DISNEY RESIDENTIAL TREATMENT FACILITY\n",
+                "license_type": " X\n",
+                "address": " DISNEYVILLE, TX\n",
+                "contact_person": " ELMER FUDD\n",
+                "telephone": " 111-111-1111\n",
+                "end_date": " X\n",
+                "reason": " FAILURE TO COMPLY\n",
+                "loc": " X\n",
+                "continue": " N\n"
+            }
+        },
+        "ca_father_in_home": {
+            "name": " MICKEY MOUSE\n",
+            "birthdate": " 600101\n",
+            "relation": " 3\n"
+        },
+        "ca_mother_in_home": {
+            "name": " MINNIE MOUSE\n",
+            "relation": " 3\n"
+        },
+        "ca_father_out_home": {
+            "name": " DONALD DUCK\n",
+            "birthday": " 700101\n",
+            "relation": " 1\n",
+            "telephone": " 123-456-7890\n",
+            "involved": " N\n"
+        },
+        "ca_mother_out_home": {
+            "name": " DAISY DUCK\n",
+            "birthdate": " 800101\n",
+            "relation": " 1\n",
+            "telephone": " 123-098-7654\n",
+            "involved": " N\n"
+        }
+    },
+    {
+        "id": {
+            "rec_type": " 1\n",
+            "tycnbr": " 1234567\n",
+            "lname": " MOUSE\n",
+            "fname": " HUEY\n",
+            "mname": " THE\n",
+            "adm": {
+                "date": {
+                    "cent": " 20\n",
+                    "ymd": " 150101\n"
+                }
+            },
+            "home": {
+                "po": " EIU\n",
+                "area": " RE1\n",
+                "eval": {
+                    "yymm": " 1501\n",
+                    "decision": " Y\n"
+                }
+            },
+            "cmnt": {
+                "cnty": " 020\n",
+                "type": " R\n",
+                "or_hear_offense": " 7350\n"
+            },
+            "beg_mon_age": {
+                "mm": " 01\n",
+                "yy": " 17\n"
+            },
+            "birth": {
+                "date": {
+                    "cent": " 20\n",
+                    "ymd": " 000101\n"
+                },
+                "city": " DISNEYVILLE\n",
+                "county": " 020\n",
+                "country": " US\n",
+                "state": " TX\n"
+            },
+            "current": {
+                "status": " DSCH\n",
+                "mf_pointer": " 1\n",
+                "as_pointer": " 2\n",
+                "rt_pointer": " 1\n",
+                "045_pointer": " 1\n"
+            },
+            "next": {
+                "as_pointer": " 3\n",
+                "ic_pointer": " 3\n",
+                "mf_pointer": " 2\n",
+                "retrieve_nbr": " 10\n",
+                "ss_pointer": " 7\n",
+                "rt_pointer": " 2\n",
+                "045_pointer": " 2\n"
+            },
+            "parole_status": " N\n",
+            "program_loc": " 999\n",
+            "program_loc_type": " J\n",
+            "race": " W\n",
+            "sex": " M\n",
+            "status": {
+                "date": {
+                    "ymd": " 150101\n",
+                    "cent": " 20\n"
+                }
+            },
+            "type_stay": " CMNT\n",
+            "update": {
+                "in_progress": " N\n",
+                "userid": " PLUTO\n",
+                "date": " 160101\n",
+                "cent": " 20\n"
+            },
+            "dna": {
+                "flag": " Y\n",
+                "date": " 150101\n"
+            },
+            "mr_flag": " 0\n",
+            "hab_fel": " N\n",
+            "ssn": " 121-21-1212\n",
+            "dob_verified": " Y\n",
+            "court_ord_trtmnt": " N\n",
+            "court_rvw_flag": " N\n",
+            "citizenship": " US\n",
+            "resident": " Y\n",
+            "los": {
+                "date": {
+                    "ymd": " 150101\n",
+                    "updated": " 150101\n"
+                },
+                "minimum": " 09\n"
+            },
+            "classifying_offense": " P3107\n",
+            "room": " 10\n",
+            "dhr_nbr": " 123123123\n",
+            "erd_date": {
+                "ymd": " 20160101\n"
+            },
+            "open_directive": " N\n",
+            "ss_counter": " 6\n",
+            "sid_nbr": " 12345678\n",
+            "height": " 5'10\"\n",
+            "weight": " 128\n",
+            "eye_color": " BRN\n",
+            "hair_color": " BRN\n",
+            "complexion": " LGT\n",
+            "description": " SCAR ON RIGHT LOWER ARM\n",
+            "min": {
+                "los": {
+                    "rec": " M\n"
+                }
+            },
+            "sev_lvl": " LM5\n",
+            "rlgn_pref": " PT\n",
+            "iq": {
+                "test_date": " 140101\n",
+                "full_scale": " 098\n",
+                "verbal": " 100\n",
+                "performance": " 099\n"
+            },
+            "test_name": " WISC-V\n",
+            "primary_language": " ENGLISH\n",
+            "spv_po": " NY2\n",
+            "cc_loc_area": " N\n",
+            "il_status": " N\n",
+            "ged_passed": " N\n",
+            "hs_diploma": " N\n"
+        }
+    },
+    {
+        "id": {
+            "rec_type": " 5\n",
+            "tycnbr": " 1234567\n"
+        },
+        "home": {
+            "addr1": " 1234 MAIN STREET\n",
+            "city": " DISNEYVILLE\n",
+            "st": " TX\n",
+            "zip": " 77777\n",
+            "county": " DISNEYLAND\n",
+            "country": " US\n",
+            "telephone": " 123-456-4321\n",
+            "medicaid_elig": " Y\n",
+            "receive_medicaid": " Y\n",
+            "history_abuse": " 1\n",
+            "abandonment": " Y\n",
+            "abuse": {
+                "physically": " 0\n",
+                "emotionally": " 2\n",
+                "sexually": " 3\n"
+            },
+            "neglect": " 0\n",
+            "away_home": " 1\n",
+            "nbr_out_home": " 1\n",
+            "nbr_failed_adopt": " 0\n",
+            "out_home_dsch_date": " 150101\n",
+            "mng_conservator": " 3\n",
+            "fam_participate": " Y\n",
+            "return": " 1\n",
+            "dad_rts_trmnated": " N\n",
+            "mom_rts_trmnated": " N\n",
+            "male": {
+                "disabled": " N\n",
+                "employer": " RETIRED\n",
+                "salary": {
+                    "per": " M\n"
+                },
+                "name": " MICKEY MOUSE\n"
+            },
+            "female": {
+                "name": " MINNIE MOUSE\n"
+            }
+        }
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "start": {
+                "mm": " 01\n",
+                "dd": " 01\n",
+                "yy": " 17\n",
+                "date_time": " 150101\n"
+            },
+            "st_cent": " 20\n",
+            "end": {
+                "mm": " 01\n",
+                "dd": " 01\n",
+                "yy": " 18\n",
+                "date_time": " 083005\n"
+            },
+            "ed_cent": " 20\n"
+        },
+        "rec_type": "  M\n",
+        "mf_pointer": {
+            "nbr": " 1\n"
+        },
+        "mf": {
+            "admission": {
+                "age": {
+                    "mm": " 8\n",
+                    "yy": " 18\n"
+                },
+                "type": " CMNT\n"
+            },
+            "cmnt": {
+                "type": " R\n",
+                "cnty": " 020\n",
+                "cent": " 20\n",
+                "date": " 150101\n"
+            },
+            "cause_nbr": " AA12345\n",
+            "citizenship": " US\n",
+            "classifying_offense": " P1234\n",
+            "court": {
+                "id": " CL02002CC\n",
+                "name": " DISNEYLAND CNTY CT AT LAW #3\n"
+            },
+            "dsch": {
+                "mm": " 02\n",
+                "dd": " 01\n",
+                "yy": " 17\n",
+                "cent": " 20\n",
+                "reason": " RPD\n"
+            },
+            "family_code": " N\n",
+            "felony": {
+                "cat": " SJ\n"
+            },
+            "cl": {
+                "felony": {
+                    "cat": " SJ\n"
+                }
+            },
+            "grade": {
+                "comp": " 10\n",
+                "enroll": " 10\n",
+                "cur": {
+                    "enrolled": " Y\n"
+                }
+            },
+            "hab_fel": " N\n",
+            "judges_name": " UNCLE SCROOGE\n",
+            "misdemeanor": " N\n",
+            "offense": {
+                "code": " 3456\n",
+                "weapon": " 0\n"
+            },
+            "oh_nbr": " 004\n",
+            "parents_marital_status": " 1\n",
+            "pl_nbr": " 0\n",
+            "race": " W\n",
+            "sch": {
+                "city": " DISNEYVILLE, TX\n",
+                "name": " DISNEYVILLE ISD\n"
+            },
+            "sex": " M\n",
+            "detsent": " N\n",
+            "alcohol_lvl": " ?\n",
+            "inhalant_lvl": " ?\n",
+            "support": " N\n",
+            "probation": {
+                "id_nbr": " 54321\n",
+                "failure": " Y\n"
+            },
+            "prob_fail_offense_code": " 3456\n",
+            "school_district": " DISNEYVILLE ISD\n",
+            "class_type": " R\n",
+            "reason_clause": " Y\n",
+            "gang_related": " N\n",
+            "attorney": " BUGS BUNNY\n",
+            "substance": {
+                "abuse": " 1\n"
+            },
+            "substance_abuse_place_req": " 1\n",
+            "cocaine_lvl": " ?\n",
+            "marijuana_lvl": " 3\n",
+            "truancy": " 0\n",
+            "edu_needs": " REG\n",
+            "court_rvw_flag": " N\n",
+            "adj_disp_date": " 150101\n",
+            "mr_flag": " 0\n",
+            "los": {
+                "date": {
+                    "ymd": " 150101\n"
+                },
+                "minimum": " 11\n"
+            },
+            "sid_nbr": " 12345678\n",
+            "erd_date": {
+                "ymd": " 20170101\n"
+            },
+            "sev_lvl": " LM5\n",
+            "classification": "  \n"
+        }
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "start": {
+                "mm": " 01\n",
+                "dd": " 02\n",
+                "yy": " 16\n",
+                "date_time": " 150101\n"
+            },
+            "st_cent": " 20\n",
+            "end": {
+                "mm": " 12\n",
+                "dd": " 02\n",
+                "yy": " 16\n",
+                "date_time": " 120505\n"
+            },
+            "ed_cent": " 20\n",
+            "mf_pointer": " 1\n",
+            "loc": " BOA\n",
+            "loc_type": " A\n",
+            "update": {
+                "date": " 160101\n",
+                "userid": " SNOW WHITE\n"
+            }
+        },
+        "rec_type": " AA\n",
+        "as_pointer_nbr": " 1\n",
+        "as": {
+            "mf_rec": " Y\n",
+            "parole_stat_flag": " N\n",
+            "recep_type_adm": " NC\n",
+            "temp_adm_flag": " N\n",
+            "days": {
+                "on_esc": " 0\n",
+                "abs": " 0\n",
+                "in_non_tyc_det": " 0\n",
+                "jail": " 0\n",
+                "assigned": " 45\n",
+                "on_frlo": " 0\n"
+            },
+            "mvnt": {
+                "code": " IP\n",
+                "type": " ABCD\n"
+            },
+            "sent": {
+                "date": {
+                    "ymd": " 160102\n"
+                },
+                "loc": " RN2\n"
+            },
+            "erd_date": {
+                "ymd": " 20170303\n"
+            }
+        }
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "as_pointer": " 1\n",
+            "retrieve_nbr": " 1\n",
+            "loc": " BOA\n",
+            "loc_type": " A\n",
+            "start": {
+                "date_time": " 150101\n",
+                "dd": " 01\n",
+                "mm": " 02\n",
+                "yy": " 16\n"
+            },
+            "st_cent": " 20\n",
+            "end": {
+                "date_time": " 153009\n",
+                "dd": " 09\n",
+                "mm": " 15\n",
+                "yy": " 16\n"
+            },
+            "ed_cent": " 20\n",
+            "update": {
+                "date": " 151013\n",
+                "userid": " BAMBI\n"
+            }
+        },
+        "rec_type": " SS\n",
+        "ss": {
+            "loc": " BOA\n",
+            "loc_type": " A\n",
+            "type_serv": " S40\n",
+            "pymnt_period": " N\n",
+            "serv_days": " 0000000\n",
+            "rate_code": " N\n",
+            "reason_code": " PRCO\n"
+        },
+        "rate": " 0.00\n"
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "as_pointer": " 1\n",
+            "retrieve_nbr": " 2\n",
+            "loc": " BOA\n",
+            "loc_type": " A\n",
+            "start": {
+                "date_time": " 151015\n",
+                "dd": " 10\n",
+                "mm": " 10\n",
+                "yy": " 16\n"
+            },
+            "st_cent": " 20\n",
+            "end": {
+                "date_time": " 130102\n",
+                "dd": " 10\n",
+                "mm": " 10\n",
+                "yy": " 16\n"
+            },
+            "ed_cent": " 20\n",
+            "update": {
+                "date": " 161010\n",
+                "userid": " SNOW WHITE\n"
+            }
+        },
+        "rec_type": " SS\n",
+        "ss": {
+            "loc": " BOA\n",
+            "loc_type": " A\n",
+            "type_serv": " A4B\n",
+            "pymnt_period": " N\n",
+            "serv_days": " 0000000\n",
+            "rate_code": " N\n",
+            "lump_pointer": " 2\n",
+            "reason_code": " MOVE\n"
+        },
+        "rate": " 0.00\n"
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "ed_cent": " 20\n",
+            "end": {
+                "date_time": " 163015\n",
+                "dd": " 25\n",
+                "mm": " 08\n",
+                "yy": " 17\n"
+            },
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "mf_pointer": " 1\n",
+            "start": {
+                "date_time": " 163015\n",
+                "yy": " 16\n",
+                "mm": " 10\n",
+                "dd": " 10\n"
+            },
+            "st_cent": " 20\n",
+            "rt_pointer": " 1\n",
+            "update": {
+                "date": " 161225\n",
+                "userid": " PLUTO\n"
+            }
+        },
+        "rec_type": " AS\n",
+        "as": {
+            "il_flag": " N\n",
+            "mf_rec": " N\n",
+            "parole_stat_flag": " N\n",
+            "prev_nontmp_loc": " BOA\n",
+            "prev_nontmp_loc_type": " A\n",
+            "temp_adm_flag": " N\n",
+            "cc_loc_area": " N\n",
+            "days": {
+                "on_esc": " 0\n",
+                "abs": " 0\n",
+                "in_non_tyc_det": " 0\n",
+                "jail": " 0\n",
+                "assigned": " 254\n",
+                "on_frlo": " 150\n"
+            },
+            "rcvd": {
+                "date": {
+                    "ymd": " 161010\n"
+                },
+                "loc": " RN2\n"
+            },
+            "mvnt": {
+                "type": " DSCH\n",
+                "code": " RPD\n"
+            }
+        },
+        "as_pointer_nbr": " 2\n"
+    },
+    {
+        "rec_type": " RT\n",
+        "rec": {
+            "as_pointer": " 2\n",
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "st_cent": " 20\n",
+            "start": {
+                "date_time": " 161010\n",
+                "dd": " 15\n",
+                "mm": " 10\n",
+                "yy": " 16\n"
+            },
+            "tycnbr": " 1234567\n",
+            "ed_cent": " 20\n",
+            "end": {
+                "date_time": " 173030\n",
+                "dd": " 01\n",
+                "mm": " 02\n",
+                "yy": " 17\n"
+            }
+        },
+        "rate": " 180.75\n",
+        "rt_level_of_care": " 1\n",
+        "rt_pointer": " 1\n"
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "as_pointer": " 2\n",
+            "retrieve_nbr": " 3\n",
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "start": {
+                "date_time": " 150000\n",
+                "dd": " 15\n",
+                "mm": " 10\n",
+                "yy": " 16\n"
+            },
+            "st_cent": " 20\n",
+            "end": {
+                "date_time": " 160000\n",
+                "dd": " 01\n",
+                "mm": " 02\n",
+                "yy": " 17\n"
+            },
+            "ed_cent": " 20\n",
+            "update": {
+                "date": " 160501\n",
+                "userid": " PLUTO\n"
+            }
+        },
+        "rec_type": " SS\n",
+        "ss": {
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "type_serv": " S18\n",
+            "pymnt_period": " N\n",
+            "serv_days": " 0000000\n",
+            "rate_code": " N\n",
+            "lump_pointer": " 3\n",
+            "reason_code": " OFFB\n"
+        },
+        "rate": " 0.00\n"
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "as_pointer": " 2\n",
+            "retrieve_nbr": " 4\n",
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "start": {
+                "date_time": " 161010\n",
+                "dd": " 15\n",
+                "mm": " 11\n",
+                "yy": " 16\n"
+            },
+            "st_cent": " 20\n",
+            "end": {
+                "date_time": " 163000\n",
+                "dd": " 01\n",
+                "mm": " 04\n",
+                "yy": " 17\n"
+            },
+            "ed_cent": " 20\n",
+            "update": {
+                "date": " 160618\n",
+                "userid": " PLUTO\n"
+            }
+        },
+        "rec_type": " SS\n",
+        "ss": {
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "type_serv": " S60\n",
+            "pymnt_period": " N\n",
+            "serv_days": " 0000000\n",
+            "rate_code": " N\n",
+            "lump_pointer": " 4\n",
+            "reason_code": " OFFB\n"
+        },
+        "rate": " 0.00\n"
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "as_pointer": " 2\n",
+            "st_cent": " 20\n",
+            "start": {
+                "date_time": " 1608281000\n",
+                "dd": " 28\n",
+                "mm": " 08\n",
+                "yy": " 16\n",
+                "time": " 1000\n"
+            },
+            "ed_cent": " 20\n",
+            "end": {
+                "date_time": " 1706181200\n",
+                "dd": " 18\n",
+                "mm": " 06\n",
+                "yy": " 17\n",
+                "time": " 1200\n"
+            },
+            "retrieve_nbr": " 5\n",
+            "update": {
+                "date": " 20170618\n"
+            }
+        },
+        "rec_type": " ST\n",
+        "st": {
+            "type": " FRLO\n",
+            "st_type_frlo": " BW\n",
+            "st_days_paid": " 5\n"
+        }
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "as_pointer": " 2\n",
+            "st_cent": " 20\n",
+            "start": {
+                "date_time": " 1601261345\n",
+                "dd": " 26\n",
+                "mm": " 01\n",
+                "yy": " 16\n",
+                "time": " 1345\n"
+            },
+            "ed_cent": " 20\n",
+            "end": {
+                "date_time": " 1702011400\n",
+                "dd": " 01\n",
+                "mm": " 02\n",
+                "yy": " 17\n",
+                "time": " 1400\n"
+            },
+            "retrieve_nbr": " 6\n",
+            "update": {
+                "date": " 20160228\n"
+            }
+        },
+        "rec_type": " ST\n",
+        "st": {
+            "type": " FRLO\n",
+            "st_type_frlo": " BW\n",
+            "st_days_paid": " 5\n"
+        }
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "as_pointer": " 2\n",
+            "st_cent": " 20\n",
+            "start": {
+                "date_time": " 1603301045\n",
+                "dd": " 30\n",
+                "mm": " 03\n",
+                "yy": " 16\n",
+                "time": " 1045\n"
+            },
+            "ed_cent": " 20\n",
+            "end": {
+                "date_time": " 1707300808\n",
+                "dd": " 30\n",
+                "mm": " 07\n",
+                "yy": " 17\n",
+                "time": " 0808\n"
+            },
+            "retrieve_nbr": " 7\n",
+            "update": {
+                "date": " 20171225\n"
+            }
+        },
+        "rec_type": " ST\n",
+        "st": {
+            "type": " FRLO\n",
+            "st_type_frlo": " BW\n",
+            "st_days_paid": " 5\n"
+        }
+    },
+    {
+        "rate": " 190.00\n",
+        "rt_level_of_care": " 1\n",
+        "rec": {
+            "as_pointer": " 2\n",
+            "end": {
+                "date_time": " 160731\n",
+                "dd": " 31\n",
+                "mm": " 07\n",
+                "yy": " 16\n"
+            },
+            "ed_cent": " 20\n",
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "start": {
+                "date_time": " 160501\n",
+                "dd": " 01\n",
+                "mm": " 05\n",
+                "yy": " 16\n"
+            },
+            "st_cent": " 20\n",
+            "tycnbr": " 1234567\n",
+            "mf_pointer": " 1\n"
+        },
+        "rec_type": " RT\n"
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "as_pointer": " 2\n",
+            "retrieve_nbr": " 5\n",
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "start": {
+                "date_time": " 151010\n",
+                "dd": " 10\n",
+                "mm": " 10\n",
+                "yy": " 15\n"
+            },
+            "st_cent": " 20\n",
+            "end": {
+                "date_time": " 160505\n",
+                "dd": " 05\n",
+                "mm": " 05\n",
+                "yy": " 16\n"
+            },
+            "ed_cent": " 20\n",
+            "update": {
+                "date": " 160630\n",
+                "userid": " PLUTO\n"
+            }
+        },
+        "rec_type": " SS\n",
+        "ss": {
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "type_serv": " S99\n",
+            "pymnt_period": " N\n",
+            "serv_days": " 0000000\n",
+            "rate_code": " N\n",
+            "lump_pointer": " 5\n",
+            "reason_code": " OFFB\n"
+        },
+        "rate": " 0.00\n"
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "as_pointer": " 2\n",
+            "retrieve_nbr": " 6\n",
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "start": {
+                "date_time": " 160510\n",
+                "dd": " 10\n",
+                "mm": " 05\n",
+                "yy": " 16\n"
+            },
+            "st_cent": " 20\n",
+            "end": {
+                "date_time": " 160530\n",
+                "dd": " 30\n",
+                "mm": " 05\n",
+                "yy": " 16\n"
+            },
+            "ed_cent": " 20\n",
+            "update": {
+                "date": " 160530\n",
+                "userid": " PLUTO\n"
+            }
+        },
+        "rec_type": " SS\n",
+        "ss": {
+            "loc": " 999\n",
+            "loc_type": " J\n",
+            "type_serv": " S49\n",
+            "pymnt_period": " N\n",
+            "serv_days": " 0000000\n",
+            "rate_code": " N\n",
+            "lump_pointer": " 6\n",
+            "reason_code": " OFFB\n"
+        },
+        "rate": " 0.00\n"
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "mf_pointer": " 1\n"
+        },
+        "rec_type": " OH\n",
+        "oh": {
+            "tot": {
+                "refs": " 009\n",
+                "adj": {
+                    "cert": " 004\n"
+                },
+                "prev": {
+                    "res": " 0\n"
+                }
+            },
+            "gang": {
+                "aff": {
+                    "name": " SMILEY\n"
+                },
+                "fam": " ?\n"
+            },
+            "juv": {
+                "just": {
+                    "history": " 1\n"
+                }
+            },
+            "adj": {
+                "date": " X\n",
+                "off": {
+                    "cd": " X\n"
+                }
+            },
+            "ref": {
+                "date": " 151225\n",
+                "code": " 2992\n"
+            },
+            "disp": " RD\n",
+            "off": {
+                "level": " X\n",
+                "ref": {
+                    "level": " FL\n"
+                }
+            }
+        },
+        "oh_nbr": {
+            "ref": {
+                "juv": {
+                    "auth": " 7\n"
+                }
+            },
+            "adj": {
+                "delinq": " 4\n",
+                "cins": " 0\n"
+            }
+        }
+    },
+    {
+        "rec": {
+            "tycnbr": " 1234567\n",
+            "mf_pointer": " 1\n",
+            "start": {
+                "mm": " 07\n",
+                "dd": " 09\n",
+                "yy": " 16\n",
+                "date_time": " 151001\n"
+            },
+            "st_cent": " 20\n",
+            "update": {
+                "userid": " BAMBI\n",
+                "mode": " A\n",
+                "date": " 151001\n",
+                "cent": " 20\n"
+            },
+            "update_time": " 1234\n"
+        },
+        "rec_type": " MLOS\n",
+        "mlos": {
+            "off": {
+                "cl": {
+                    "code": " G3113\n"
+                }
+            },
+            "cl": {
+                "fel": {
+                    "gr": " SJ\n"
+                }
+            },
+            "sev": {
+                "flag": " 0\n",
+                "rating": " L\n"
+            },
+            "refs": {
+                "score": " 3\n"
+            },
+            "adjs": {
+                "score": " 2\n"
+            },
+            "cmnt": {
+                "age": {
+                    "score": " 0\n"
+                }
+            },
+            "ap": {
+                "score": " 1\n",
+                "off": " N\n"
+            },
+            "prior": {
+                "pls": {
+                    "score": " 1\n"
+                }
+            },
+            "assess": {
+                "rating": " M\n",
+                "score": " 9\n"
+            },
+            "mons": " 09\n",
+            "approved": {
+                "by": " SPIDERMAN Legal Asst. II\n"
+            },
+            "sx": {
+                "off": " N\n"
+            },
+            "wc": {
+                "off": " N\n"
+            }
+        }
+    }
+]
