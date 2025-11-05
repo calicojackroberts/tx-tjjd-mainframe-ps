@@ -157,7 +157,7 @@ def read_file_into_dict(filepath):
                     if part == 'CCS':
                         continue
                     part = part.lower()
-                    if i == len(parts) - 1:  # Last part is the actual key for the value
+                    if i == len(parts) - 1:  
                         current_dict[part] = value
                     else:
                         if part not in current_dict or not isinstance(current_dict[part], dict):
@@ -171,7 +171,6 @@ def read_file_into_dict(filepath):
         print(f"An error occurred: {e}")
     return data
 
-# Example usage:
 if __name__ == "__main__":
     file_name = "./test-data/data-model.txt"
     data = read_file_into_dict(file_name)
